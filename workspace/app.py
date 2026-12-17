@@ -131,7 +131,7 @@ def run_chat_pipeline(query: str, stage: int) -> dict[str, Any]:
     }
 
 
-MICRO_UI_HTML = """<!DOCTYPE html>
+MICRO_UI_HTML = r"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
