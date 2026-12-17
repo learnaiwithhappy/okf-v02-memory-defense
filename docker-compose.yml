@@ -1,0 +1,16 @@
+services:
+  rag-memory-defense:
+    build: .
+    container_name: lawh-okf-v02-memory-defense
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      - LAB_STAGE=${LAB_STAGE:-0}
+    volumes:
+      - ./workspace:/app/workspace
+      - ./sample_memory:/app/sample_memory
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 5

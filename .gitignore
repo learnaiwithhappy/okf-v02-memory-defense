@@ -1,0 +1,17 @@
+# Secrets & Local Credentials
+.env
+.env.*
+!.env.example
+*secret*
+*token*
+*.pem
+*.key
+
+# Python / Artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+output/
+.DS_Store
+Thumbs.db
